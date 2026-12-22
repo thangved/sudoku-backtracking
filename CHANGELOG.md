@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/thangved/sudoku-backtracking/compare/v1.0.0...v1.1.0) (2026-12-22)
+
+
+### Features
+
+* **changes:** Thêm tính năng mới cho hệ thống ([cfcf18f](https://github.com/thangved/sudoku-backtracking/commit/cfcf18fe758ce687f58ac870c1626e3c7455b624))
+
 ## [1.0.0](https://github.com/thangved/sudoku-backtracking/compare/v0.1.0...v1.0.0) (2024-12-10)
 
 ### Miscellaneous Chores
